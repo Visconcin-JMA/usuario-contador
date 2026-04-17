@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/joao/contador/usuario-contador/pages/index.js"],"sourcesContent":["import { useState } from \"react\"\n\nexport default function Home(){\n    return(<div>Home\n        <Contador/>\n    </div>)\n}\nfunction Contador(){\n    const [numero,setNumero] = useState(0)\n    function adicionarContador(){\n        setNumero(numero+1)\n    }\n    return(<div><div>{numero}</div><button onClick={adicionarContador}>Adicionar</button></div>)\n}\n"],"names":["Home","Contador","numero","setNumero","adicionarContador","onClick"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACpB,qBAAO,qKAAC;;YAAI;0BACR,qKAACC;;;;;;;;;;;AAET;AACA,SAASA;IACL,MAAM,CAACC,QAAOC,UAAU,GAAG,IAAA,+GAAQ,EAAC;IACpC,SAASC;QACLD,UAAUD,SAAO;IACrB;IACA,qBAAO,qKAAC;;0BAAI,qKAAC;0BAAKA;;;;;;0BAAa,qKAAC;gBAAOG,SAASD;0BAAmB;;;;;;;;;;;;AACvE"}}]
+}
